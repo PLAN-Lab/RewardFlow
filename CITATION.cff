@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this project in your research, please cite the paper below.
+title: RewardFlow
+authors:
+- name: RewardFlow contributors
+repository-code: https://github.com/PLAN-Lab/RewardFlow
+preferred-citation:
+  type: conference-paper
+  title: 'RewardFlow: Generate Images by Optimizing What You Reward'
+  authors:
+  - family-names: Susladkar
+    given-names: Onkar
+  - family-names: Jang
+    given-names: Dong-Hwan
+  - family-names: Prakash
+    given-names: Tushar
+  - family-names: Juvekar
+    given-names: Adheesh
+  - family-names: Shah
+    given-names: Vedant
+  - family-names: Barik
+    given-names: Ayush
+  - family-names: Bashir
+    given-names: Nabeel
+  - family-names: Wahed
+    given-names: Muntasir
+  - family-names: Shrirao
+    given-names: Ritish
+  - family-names: Lourentzou
+    given-names: Ismini
+  collection-title: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  start: 20066
+  end: 20076
+  url: https://openaccess.thecvf.com/content/CVPR2026/html/Susladkar_RewardFlow_Generate_Images_by_Optimizing_What_You_Reward_CVPR_2026_paper.html

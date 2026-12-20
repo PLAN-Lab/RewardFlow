@@ -1,0 +1,5 @@
+# Third-party notices
+
+- **[Apache 2.0](LICENSE)** — [Hugging Face Diffusers](https://github.com/huggingface/diffusers/blob/main/LICENSE), [Black Forest Labs and InstantX](https://github.com/PLAN-Lab/RewardFlow/blob/main/src/diffusers/models/transformers/transformer_FluxRewardFlow.py#L1-L13).
+- **[MIT](https://opensource.org/license/mit)** — [LabML](https://github.com/labmlai/annotated_deep_learning_paper_implementations/blob/master/license), [OpenAI](https://github.com/PLAN-Lab/RewardFlow/blob/main/src/diffusers/pipelines/dit/pipeline_dit.py#L4-L5), [Würstchen](https://github.com/dome272/Wuerstchen/blob/main/LICENSE), [Paella VQ](https://github.com/dome272/Paella/blob/main/LICENSE) and the [Würstchen scheduler](https://github.com/PLAN-Lab/RewardFlow/blob/main/src/diffusers/schedulers/scheduling_ddpm_wuerstchen.py#L1).
+- **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** — [DiT](https://github.com/facebookresearch/DiT/blob/main/LICENSE.txt) by William Peebles and Saining Xie, and [Bria FIBO](https://github.com/PLAN-Lab/RewardFlow/blob/main/src/diffusers/pipelines/bria_fibo/pipeline_bria_fibo.py#L1-L9) by Bria.ai.
