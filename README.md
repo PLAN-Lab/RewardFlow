@@ -30,7 +30,7 @@ This repository contains RewardFlow code and scripts for:
 Run all commands from repo root:
 
 ```bash
-cd /data/home/onkar/offical_code/RewardFlow
+cd RewardFlow
 ```
 
 ### 1) Create Environment
